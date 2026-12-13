@@ -1,0 +1,16 @@
+name = "crochetProof"
+version = "0.1.0"
+defaultTargets = ["CrochetProof", "Cases", "Tests", "crochetDemo"]
+
+[[lean_lib]]
+name = "CrochetProof"
+
+[[lean_exe]]
+name = "crochetDemo"
+root = "Main"
+
+[[lean_lib]]
+name = "Cases"
+
+[[lean_lib]]
+name = "Tests"
